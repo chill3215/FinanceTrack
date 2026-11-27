@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use FinanceTrack, please cite it as follows."
+
+title: "FinanceTrack"
+version: 1.0.0
+
+authors:
+  - family-names: "Le"
+    given-names: "Thi Linh Chi"
+
+url: "https://github.com/chill3215/FinanceTrack"
+
+abstract: >
+  A full-stack web application for tracking financial data and
+  managing a user's financial portfolio.
+
+keywords:
+  - finance
+  - financial portfolio
+  - Plaid
+  - React
+  - Node.js
+  - MongoDB
